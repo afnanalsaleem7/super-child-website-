@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل</title>
+    <link rel="stylesheet" href="register_style.css">
+</head>
+<body>
+    <header>
+        <h1>تسجيل</h1>
+    </header>
+    
+    <main>
+        <div class="form-container">
+            <form id="registrationForm">
+                <label for="name">الاسم:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">البريد الإلكتروني:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="club">اختر النادي:</label>
+                <select id="club" name="club" required>
+                    <option value="art">نادي الفنون</option>
+                    <option value="martialArts">نادي الفنون القتالية</option>
+                    <option value="interactive">نادي التفاعلات الجماعية</option>
+                    <option value="science">نادي العلوم</option>
+                    <option value="reading">نادي القراءة</option>
+                    <option value="sports">نادي الأنشطة الرياضية</option>
+                </select>
+
+                <button type="submit">تسجيل</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 نادي الأطفال</p>
+    </footer>
+</body>
+</html>

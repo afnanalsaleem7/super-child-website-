@@ -1,0 +1,103 @@
+HTML
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي الأبطال الصغار</title>
+    <link rel="stylesheet" href="project.css"> <!-- رابط لملف CSS -->
+</head>
+<body>
+    <!-- الهيدر والشعار -->
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo.jpg" alt="Logo" id="logo"> <!-- اللوغو -->
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="project.html">الرئيسية</a></li>
+                    <li><a href="#">من نحن</a></li>
+                    <li><a href="index2.html" class="clubs-button">انشطتنا</a></li>
+                    
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="row">
+        <div class="col-1">
+            <h1>نادي الأبطال الصغار، عالم مليء بالتحديات والمرح</h1>
+            <p>في نادي الأبطال الصغار، نقدم للأطفال أنشطة مميزة تساعدهم على تطوير مهاراتهم البدنية والفكرية.</p>
+            <p>انضموا إلينا ودعوا أطفالكم يكتشفون مواهبهم من خلال الألعاب والتحديات الممتعة.</p>
+        </div>
+
+        <div class="col-2">
+            <img src="photo_2024-10-07_13-09-30.jpg" id="banner" alt="أنشطة الأطفال">
+            <!-- الأزرار لتغيير الصور -->
+            <div class="buttons">
+                <button class="btn"></button> <!-- زر بدون نص -->
+                <button class="btn"></button> <!-- زر بدون نص -->
+            </div>
+        </div>
+    </div>
+
+    <!-- عنوان ساعات العمل -->
+    <div class="work-hours">
+        <h2 id="work-hours-title" style="cursor: pointer;">ساعات العمل</h2>
+        <table id="work-hours-table" style="display: none;">
+            <thead>
+                <tr>
+                    <th>اليوم</th>
+                    <th>من</th>
+                    <th>إلى</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>الأحد</td>
+                    <td>8:00 صباحًا</td>
+                    <td>5:00 مساءً</td>
+                </tr>
+                <tr>
+                    <td>الاثنين</td>
+                    <td>8:00 صباحًا</td>
+                    <td>5:00 مساءً</td>
+                </tr>
+                <tr>
+                    <td>الثلاثاء</td>
+                    <td>8:00 صباحًا</td>
+                    <td>5:00 مساءً</td>
+                </tr>
+                <tr>
+                    <td>الأربعاء</td>
+                    <td>8:00 صباحًا</td>
+                    <td>5:00 مساءً</td>
+                </tr>
+                <tr>
+                    <td>الخميس</td>
+                    <td>8:00 صباحًا</td>
+                    <td>5:00 مساءً</td>
+                </tr>
+                <tr>
+                    <td>الجمعة</td>
+                    <td>إجازة</td>
+                    <td>إجازة</td>
+                </tr>
+                <tr>
+                    <td>السبت</td>
+                    <td>إجازة</td>
+                    <td>إجازة</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- رابط لملف JavaScript -->
+    <script src="time.js"></script>
+</body>
+</html>

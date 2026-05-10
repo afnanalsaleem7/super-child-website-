@@ -1,0 +1,215 @@
+
+header {
+  background-color: #1a73e8; /* لون خلفية الهيدر */
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px; /* حجم اللوغو */
+}
+
+.navbar nav ul {
+  display: flex;
+  list-style-type: none;
+  gap: 20px; /* المسافة بين الروابط */
+}
+
+.navbar nav ul li a {
+  color: #fff; /* لون النص الأبيض */
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.navbar nav ul li a:hover {
+  color: #ffcc00; /* تغيير اللون عند التمرير */
+}
+
+/* تنسيق الجدول */
+.work-hours {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.work-hours h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #1a73e8;
+  cursor: pointer;
+}
+
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #1a73e8;
+}
+
+th {
+  background-color: #1a73e8;
+  color: #fff;
+}
+
+td {
+  color: #333;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+/* تصحيح تخطيط الصفحة باستخدام flexbox */
+.row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* الصورة */
+.col-2 img {
+  width: 60%;
+  max-width: 600px;
+  border-radius: 15px;
+  margin-top: 10px;
+  display: block;
+  transition: transform 0.3s ease-in-out;
+}
+
+.col-2 {
+  display: flex;
+  justify-content: center; /* توسيط العناصر أفقيًا */
+  align-items: center; /* توسيط العناصر عموديًا */
+  flex-direction: column; /* ترتيب العناصر عموديًا */
+}
+
+/* الأزرار الدائرية */
+.buttons {
+  display: flex;
+  gap: 10px; /* المسافة بين الأزرار */
+  margin-top: 10px;
+}
+
+.buttons button {
+  width: 40px;
+  height: 40px;
+  background-color: #1a73e8;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.buttons button:hover {
+  background-color: #0b59d1;
+}
+
+/* تنسيق النصوص */
+p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align: center; /* محاذاة النص في المنتصف */
+  color: #1a73e8; /* لون الخط: أزرق فاتح */
+  font-size: 30px;  
+  margin-bottom: 20px; /* مسافة أسفل العنوان */
+}
+
+
+/* تأثير الزوم */
+.zoom {
+  animation: zoomout 0.5s linear 1;
+}
+
+@keyframes zoomout {
+  0% {
+      transform: scale(1.2);
+  }
+  100% {
+      transform: scale(1);
+  }
+}
+
+body {
+  background-color: #E0F7FA; /* لون أزرق فاتح جدًا */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif; /* تحديد خط مناسب */
+}
+
+
+
+/* تنسيق قسم الأنشطة */
+.activities {
+  text-align: center;
+  padding: 20px;
+}
+
+.activities h1 {
+  font-size: 36px;
+  color: #1a73e8;
+  margin-bottom: 20px;
+}
+
+.activity-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* تنسيق البطاقات (cards) */
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  font-size: 20px;
+  color: #1a73e8;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #333;
+}
+.contact {
+  display: inline-block;
+  margin: 10px;
+  
+}
+.contact img {
+  cursor: pointer;
+    width: 50px;
+    height: auto; 
+    transition: transform 0.2s;
+   
+}
+.contact img:hover{
+  transform: scale(1.1);
+}
